@@ -1,6 +1,36 @@
-# LocalBid API
+# LocalBid Monorepo
 
-A Laravel 12 REST API for a **location-based marketplace** where customers find nearby products, make offers, and vendors manage listings and negotiations.
+LocalBid is a monorepo for a **location-based marketplace** where customers find nearby products, make offers, and vendors manage listings and negotiations.
+
+## Repository Structure
+
+- `/` — Laravel 12 REST API backend
+- `/mobile` — Expo React Native mobile app
+
+## Running the Monorepo
+
+### Backend
+
+```bash
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan db:seed --class=RoleSeeder
+php artisan queue:work redis --daemon
+php artisan serve
+```
+
+### Mobile
+
+```bash
+cd mobile
+cp .env.example .env
+npm install
+npm run start
+```
+
+Set `EXPO_PUBLIC_API_URL` in `/mobile/.env` to the Laravel API URL (for example `http://localhost:8000`).
 
 ## Table of Contents
 
