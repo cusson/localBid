@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "LocalBid",
+    "slug": "localbid",
+    "version": "1.0.0",
+    "platforms": ["ios", "android"],
+    "scheme": "localbid",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F9FAFB"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      ["expo-location", { "locationAlwaysAndWhenInUsePermission": "Allow LocalBid to use your location." }],
+      ["expo-camera", { "cameraPermission": "Allow LocalBid to access your camera." }],
+      ["expo-image-picker", { "photosPermission": "Allow LocalBid to access your photos." }],
+      ["expo-notifications", { "color": "#2563EB" }]
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F9FAFB",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

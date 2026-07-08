@@ -19,3 +19,7 @@ yarn-error.log
 /.idea
 /.nova
 /.vscode
+/mobile/node_modules
+/mobile/.expo
+/mobile/dist
+/mobile/.env
